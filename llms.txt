@@ -1,0 +1,17 @@
+# A common detector for noisy, lossy measurements
+
+At fixed visibility above one half and below one, a common detector simulates all noisy lossy measurements within a relative O(1/d) of the projective efficiency threshold. Its finite outcome count has a matching leading exponent.
+
+Visibility is fixed strictly between one half and one. The constants may depend on visibility. The construction offers an existence and outcome-count bound. It does not establish the optimal finite-dimensional efficiency or an efficient universal algorithm.
+
+## Questions
+
+- [How are all the effects reproduced exactly?](science/compatibility.md) Define the loss model, prove the efficiency ceiling and turn a response bound into exact matrix identities.
+- [Why do nearby directions cause only a small loss?](science/cap-bounds.md) Bound collisions and control the sign of every Hermitian test under conditional Haar measure.
+- [How many labels must be stored?](science/finite-parent.md) Sample whole bases for exact normalization and prove the covering lower bound.
+- [Which experiments or analytic limits are checked?](verification/README.md)
+- [How does this differ from earlier results?](references/related-work.md)
+- [Where are the primary sources?](references/bibliography.md)
+- [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
+- [How do the textbook definitions translate?](learning/bridge.md)
+- [Where should I start?](README.md)
