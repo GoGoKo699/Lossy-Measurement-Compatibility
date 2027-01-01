@@ -15,3 +15,6 @@ Visibility is fixed strictly between one half and one. The constants may depend 
 - [Which prerequisites lead to the proof?](learning/README.md) The 30 milestones are ordered by dependency.
 - [How do the textbook definitions translate?](learning/bridge.md)
 - [Where should I start?](README.md)
+
+How weak can the requested measurements be?
+For all finite POVMs, the optimal common detector efficiency is asymptotic to d(1−p)^(d−1) uniformly from p=(1+ε)ln(d)/d up to 1/2 for every fixed ε>0. See science/weak-visibility.md for the assumptions and proof, learning/README.md for the intuition and verification/check_weak_visibility.py for the finite check.

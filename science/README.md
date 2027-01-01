@@ -22,3 +22,7 @@ the optimal finite-dimensional efficiency or an efficient universal algorithm.
 
 [Worked example](../learning/bridge.md) · [Earlier work](../references/README.md) ·
 [Finite checks](../verification/README.md) · [Overview](../README.md)
+
+## [How weak can the requested measurements be?](weak-visibility.md)
+
+For all finite POVMs, the optimal common detector efficiency is asymptotic to d(1−p)^(d−1) uniformly from p=(1+ε)ln(d)/d up to 1/2 for every fixed ε>0.
