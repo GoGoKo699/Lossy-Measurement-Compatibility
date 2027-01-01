@@ -31,3 +31,7 @@ argument supply those conclusions.
 
 [Scientific overview](../science/README.md) · [Learning map](../learning/README.md)
 · [Main page](../README.md)
+
+## How weak can the requested measurements be?
+
+From the project root run `python3 verification/check_weak_visibility.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/weak-visibility.md) explains the finite example and its limits.

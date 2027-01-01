@@ -196,3 +196,9 @@ finite-dimensional question.
 Prerequisites — M13, M23, M29 · [Earlier work](../references/related-work.md)
 
 [Proof route](../science/README.md) · [Main page](../README.md)
+
+## How weak can the requested measurements be?
+
+Choose a direction and list the measurement vectors inside a cap centered on it. The frame identity constrains the total weight there. Use separate estimates when two caps nearly coincide and when their centers are far apart.
+
+[Follow the argument](../science/weak-visibility.md) · [Check the example](../verification/check_weak_visibility.py)

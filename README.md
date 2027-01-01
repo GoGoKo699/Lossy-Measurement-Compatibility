@@ -32,6 +32,12 @@ also bounds the outcome count $`M`$ of a finite parent on a logarithmic scale.
 
 A covering argument gives the same leading term for any positive efficiency.
 
+## How weak can the requested measurements be?
+
+For all finite POVMs, the optimal common detector efficiency is asymptotic to d(1−p)^(d−1) uniformly from p=(1+ε)ln(d)/d up to 1/2 for every fixed ε>0.
+
+[Derivation](science/weak-visibility.md) · [Worked connection](learning/README.md) · [Finite check](verification/check_weak_visibility.py)
+
 ## Reading routes
 
 - [Scientific overview](science/README.md) and [principal result](science/compatibility.md)
